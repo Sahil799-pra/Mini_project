@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spaceX Store</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="nav">
+        <div class="navTop">
+            <div class="navItem">
+             <a href = "login.html"> <img src="loginlogo.png" width="100" height="100" alt="" class="searchIcon"> </a>  
+               
+                
+            </div>
+            <div class="navItem">
+                <div class="search">
+                    <input type="text" placeholder="Search..." class="searchInput">
+                    <img src="search.png" width="20" height="20" alt="" class="searchIcon">
+                </div>
+            </div>
+            <div class="navItem">
+                <a href = "sale.jpg"><span class="limitedOffer">Special Winter Sale!</span></a>
+                <img src = "cart2.png" alt = "cart" class = "cartIcon">
+            </div>
+        </div>
+
+        <div class="navBottom">
+            <h3 class="menuItem">SNEAKER</h3>
+            <h3 class="menuItem">HIKING</h3>
+            <h3 class="menuItem">HIP HOP</h3>
+            <h3 class="menuItem">SPORT</h3>
+            <h3 class="menuItem">URBAN VOLT AIR</h3>
+        </div>
+    </nav>
+
+    <div class="slider">
+        <div class="sliderWrapper">
+
+            <div class="sliderItem">
+                <img src="air.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">Air Force<br>Fresh<br>Arrival</h1>
+                <h2 class="sliderPrice">$109</h2>
+                <a href="#product"><button class="buyButton">Buy Now</button></a>
+            </div>
+
+            <div class="sliderItem">
+                <img src="jordan.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">Air Jordan<br>New<br>Collection</h1>
+                <h2 class="sliderPrice">$189</h2>
+                <a href="#product"><button class="buyButton">Buy Now</button></a>
+            </div>
+
+            <div class="sliderItem">
+                <img src="blazer.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">Blazer<br>Premium<br>Edition</h1>
+                <h2 class="sliderPrice">$99</h2>
+                <a href="#product"><button class="buyButton">Buy Now</button></a>
+            </div>
+
+            <div class="sliderItem">
+                <img src="crater.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">Crater<br>Eco<br>Series</h1>
+                <h2 class="sliderPrice">$109</h2>
+                <a href="#product"><button class="buyButton">Buy Now</button></a>
+            </div>
+
+            <div class="sliderItem">
+                <img src="hippie.png" alt="" class="sliderImg">
+                <div class="sliderBg"></div>
+                <h1 class="sliderTitle">Hippie<br>Retro<br>Style</h1>
+                <h2 class="sliderPrice">$99</h2>
+                <a href="#product"><button class="buyButton">Buy Now</button></a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <img src="shipping.png" alt="" class="featureIcon">
+            <span class="featureTitle">FREE SHIPPING</span>
+            <span class="featureDesc">Worldwide shipping on all orders.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="return.png" alt="">
+            <span class="featureTitle">EASY RETURNS</span>
+            <span class="featureDesc">Hassle-free returns within 30 days.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="gift.png" alt="">
+            <span class="featureTitle">GIFT CARDS</span>
+            <span class="featureDesc">Surprise your loved ones easily.</span>
+        </div>
+        <div class="feature">
+            <img class="featureIcon" src="contact.png" alt="">
+            <span class="featureTitle">CUSTOMER SUPPORT</span>
+            <span class="featureDesc">We are here to help 24/7.</span>
+        </div>
+    </div>
+
+    <div class="product" id="product">
+        <img src="air.png" alt="" class="productImg">
+        <div class="productDetails">
+            <h1 class="productTitle">Air Force Premium</h1>
+            <h2 class="productPrice">$199</h2>
+            <p class="productDesc">Comfortable, stylish, and made for everyday wear. Built with premium material for long life.</p>
+
+            <div class="colors">
+                <div class="color"></div>
+                <div class="color"></div>
+            </div>
+
+            <div class="sizes">
+                <div class="size">40</div>
+                <div class="size">41</div>
+                <div class="size">42</div>
+            </div>
+
+            <button class="productButton">Buy Now</button>
+        </div>
+
+        <div class="payment">
+            <h1 class="payTitle">Personal Information</h1>
+            <label>Full Name</label>
+            <input type="text" placeholder="John Smith" class="payInput">
+
+            <label>Phone Number</label>
+            <input type="text" placeholder="+91 9876543210" class="payInput">
+
+            <label>Address</label>
+            <input type="text" placeholder="123 Main Street" class="payInput">
+
+            <h1 class="payTitle">Card Details</h1>
+            <div class="cardIcons">
+                <img src="visa.png" width="40" alt="" class="cardIcon">
+                <img src="master.png" alt="" width="40" class="cardIcon">
+            </div>
+
+            <input type="password" class="payInput" placeholder="Card Number">
+
+            <div class="cardInfo">
+                <input type="text" placeholder="MM" class="payInput sm">
+                <input type="text" placeholder="YYYY" class="payInput sm">
+                <input type="text" placeholder="CVV" class="payInput sm">
+            </div>
+
+            <button class="payButton">Checkout</button>
+            <span class="close">X</span>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footerLeft">
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">About Us</h1>
+            <ul class = "fList">  
+                    <li class="fListItem">Our Story</li>
+                    <li class="fListItem">Contact</li>
+                    <li class="fListItem">Careers</li>
+                    <li class="fListItem">Stores</li>
+           </ul>
+            </div>
+
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">Links</h1>
+                <ul class="fList">
+                    <li class="fListItem">Quick Help</li>
+                    <li class="fListItem">Refund Policy</li>
+                    <li class="fListItem">Q&A</li>
+                    <li class="fListItem">Suggestion</li>
+                </ul>
+            </div>
+
+            <div class="footerMenu">
+                <h1 class="fMenuTitle">Products</h1>
+                <ul class="fList">
+                    <li class="fListItem">Sneaker</li>
+                    <li class="fListItem">Hiking</li>
+                    <li class="fListItem">Hip Hop</li>
+                    <li class="fListItem">Sport</li>
+                    <li class="fListItem">Urban Volt Air</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footerRight">
+            <div class="footerRightMenu">
+                <h1 class="fMenuTitle">Join Our Newsletter</h1>
+                <div class="fMail">
+                    <input type="text" placeholder="your@email.com" class="fInput">
+                    <button class="fButton">Subscribe</button>
+                </div>
+            </div>
+
+            <div class="footerRightMenu">
+                <h1 class="fMenuTitle">Follow Us</h1>
+                <div class="fIcons">
+                    <img src="facebook.png" alt="" class="fIcon">
+                    <img src="twitter.png" alt="" class="fIcon">
+                    <img src="instagram.png" alt="" class="fIcon">
+                    <img src="whatsapp.png" alt="" class="fIcon">
+                </div>
+            </div>
+
+            <div class="footerRightMenu">
+                <span class="copyright">© 2026 SpaceX. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
